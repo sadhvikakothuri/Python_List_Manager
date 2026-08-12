@@ -1,0 +1,67 @@
+===== Item List Manager =====
+1. Add Item
+2. View Items
+3. Delete Item
+4. Exit
+Enter your choice: 1
+Enter item to add: Apple
+Item added successfully!
+
+===== Item List Manager =====
+1. Add Item
+2. View Items
+3. Delete Item
+4. Exit
+Enter your choice: 2
+
+Current Items:
+1. Apple
+
+===== Item List Manager =====
+1. Add Item
+2. View Items
+3. Delete Item
+4. Exit
+Enter your choice: 1
+Enter item to add: Banana
+Item added successfully!
+
+===== Item List Manager =====
+1. Add Item
+2. View Items
+3. Delete Item
+4. Exit
+Enter your choice: 3
+Enter item to delete: Apple
+Item deleted successfully!
+
+===== Item List Manager =====
+1. Add Item
+2. View Items
+3. Delete Item
+4. Exit
+Enter your choice: 2
+
+Current Items:
+1. Banana
+
+===== Item List Manager =====
+1. Add Item
+2. View Items
+3. Delete Item
+4. Exit
+Enter your choice: 4
+Thank you for using Item List Manager!
+
+
+
+
+
+
+
+
+
+
+
+
+
